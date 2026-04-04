@@ -6,7 +6,7 @@ You will probably need to create a virtual environment to avoid polluting
 your OS with python libraries that might not match already-installed dependencies:
 
 ```
-python3 -m pip venv .venv
+python3 -m venv .venv
 python3 -m pip install esphome
 ```
 
