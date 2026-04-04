@@ -7,7 +7,7 @@ your OS with python libraries that might not match already-installed dependencie
 
 ```
 python3 -m venv .venv
-python3 -m pip install esphome
+.venv/bin/python3 -m pip install esphome
 ```
 
 ## Create your basic dashboard
